@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMyRestroom | Chennai</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="logo">🚻 FindMyRestroom</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#map-section">Explore Map</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <span class="tag">CHENNAI RESTROOM FINDER</span>
+        <h1>Find a Restroom<br>Near You</h1>
+        <p>Find nearby public restrooms easily and conveniently.</p>
+
+        <div class="search-box">
+            <input id="searchInput" type="text"
+                placeholder="Enter location (e.g. T Nagar, Chennai)">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <button class="location-btn" id="locationBtn">
+            📍 Use My Current Location
+        </button>
+        <p id="statusMessage" class="status"></p>
+    </section>
+
+    <section class="content-section">
+        <div class="section-heading">
+            <div>
+                <h2>Nearby Restrooms</h2>
+                <p>Explore available demo restroom locations.</p>
+            </div>
+            <span id="resultCount">0 Places</span>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="water">Water</button>
+            <button class="filter-btn" data-filter="accessible">Accessible</button>
+            <button class="filter-btn" data-filter="open">Open Now</button>
+        </div>
+
+        <div class="main-layout">
+            <div id="restroomList" class="restroom-list"></div>
+            <div id="map-section">
+                <div id="map"></div>
+                <p class="map-note">Map data © OpenStreetMap contributors</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <h2>About FindMyRestroom</h2>
+        <p>
+            FindMyRestroom is a college mini project prototype
+            designed to help people discover public restroom
+            locations in Chennai.
+        </p>
+        <p>Note: Locations and facility details shown are sample demo data.</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 FindMyRestroom | College Mini Project</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
